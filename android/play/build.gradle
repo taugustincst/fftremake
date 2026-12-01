@@ -109,5 +109,5 @@ dependencies {
     implementation 'androidx.core:core:1.16.0'
     // Google Play Billing, for The Hollow Sky. Version 8 is the one Play
     // requires of new apps and updates from 31 Aug 2026.
-    implementation 'com.android.billingclient:billing:8.0.0'
+    implementation 'com.android.billingclient:billing:9.1.0'
 }
