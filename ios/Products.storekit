@@ -1,0 +1,27 @@
+{
+  "identifier": "5F1C0A10",
+  "nonRenewingSubscriptions": [],
+  "products": [
+    {
+      "displayPrice": "5.99",
+      "familyShareable": false,
+      "internalID": "6F0A1B2C",
+      "localizations": [
+        {
+          "description": "The Hollow Sky",
+          "displayName": "The Hollow Sky",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.taugustincst.elderon.hollow_sky",
+      "referenceName": "The Hollow Sky",
+      "type": "NonConsumable"
+    }
+  ],
+  "settings": {},
+  "subscriptionGroups": [],
+  "version": {
+    "major": 4,
+    "minor": 0
+  }
+}

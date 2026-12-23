@@ -1,0 +1,62 @@
+{
+  "background": "#0f1020",
+  "darkBackground": true,
+  "audio": "ambient",
+  "edgeToEdge": true,
+  "keepAwake": true,
+  "store": {
+    "bridge": "ElderonPlay",
+    "pageProduct": "hollow_sky",
+    "productID": "com.taugustincst.elderon.hollow_sky"
+  },
+  "web": {
+    "root": ".",
+    "include": [
+      "index.html",
+      "manifest.webmanifest",
+      "privacy.html",
+      "*.css",
+      "css/**",
+      "js/**",
+      "icons/**",
+      "fonts/**",
+      "img/**",
+      "audio/**",
+      "sound/**"
+    ],
+    "replace": [
+      [
+        "über the App Store",
+        "über den App Store"
+      ],
+      [
+        "Demande à the App Store",
+        "Demande à l’App Store"
+      ],
+      [
+        "a través de l’App Store",
+        "a través de la App Store"
+      ],
+      [
+        "confirmación de l’App Store",
+        "confirmación de la App Store"
+      ],
+      [
+        "que L’App Store",
+        "que la App Store"
+      ],
+      [
+        "; L’App Store",
+        "; l’App Store"
+      ],
+      [
+        "; La App Store",
+        "; la App Store"
+      ],
+      [
+        "; The App Store",
+        "; the App Store"
+      ]
+    ]
+  }
+}
