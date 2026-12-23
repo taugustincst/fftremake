@@ -4,6 +4,7 @@
   "audio": "ambient",
   "edgeToEdge": true,
   "keepAwake": true,
+  "enlargeOnPad": false,
   "store": {
     "bridge": "ElderonPlay",
     "pageProduct": "hollow_sky",
